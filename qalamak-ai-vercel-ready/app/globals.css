@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fbfaf6;
+  --foreground: #09090b;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+::selection {
+  background: #bbf7d0;
+  color: #052e16;
+}
+
+.glow {
+  background: radial-gradient(circle at top right, rgba(16,185,129,.18), transparent 35%), radial-gradient(circle at bottom left, rgba(245,158,11,.14), transparent 33%);
+}
